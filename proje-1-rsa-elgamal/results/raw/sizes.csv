@@ -1,0 +1,10 @@
+alg,variant,bits,public_key_bytes,private_key_bytes,ciphertext_bytes
+RSA,textbook,2048,259,1152,256
+ElGamal,textbook,2048,513,256,512
+ElGamal,"sabit grup, p ve g paylaşılır",2048,256,256,512
+RSA,textbook,3072,387,1727,384
+ElGamal,textbook,3072,769,384,768
+ElGamal,"sabit grup, p ve g paylaşılır",3072,384,384,768
+RSA,textbook,4096,515,2304,512
+ElGamal,textbook,4096,1025,512,1024
+ElGamal,"sabit grup, p ve g paylaşılır",4096,512,512,1024

@@ -1,0 +1,5 @@
+cryptography>=42
+matplotlib>=3.8
+psutil>=5.9
+pytest>=8
+mpmath>=1.3
